@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.9.0.schema.json
+# Filled in by .github/workflows/release.yml; see docs/RELEASING.md.
+PackageIdentifier: Rafita2840.MenYou
+PackageVersion: '0.2.0'
+MinimumOSVersion: 10.0.22631.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+  - RelativeFilePath: menyou.exe
+    PortableCommandAlias: menyou
+  - RelativeFilePath: menyou-settings.exe
+    PortableCommandAlias: menyou-settings
+Installers:
+  - Architecture: x64
+    InstallerUrl: 'https://github.com/Rafita2840/menYou/releases/download/v0.2.0/menyou-0.2.0-x64.zip'
+    InstallerSha256: 'DE7B9BA90E9258946A289EC289DBD904A5BB631EE46243EBC3A57B93DD221D15'
+ManifestType: installer
+ManifestVersion: 1.9.0
